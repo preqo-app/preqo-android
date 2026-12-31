@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PREQO</string>
+    <string name="tagline">Plan • Study • Excel</string>
+    <string name="welcome_title">Welcome.\nWhat should we call you?</string>
+    <string name="welcome_body">We use it to greet you.</string>
+    <string name="name_label">Your name</string>
+    <string name="name_note">Your name stays on this phone.</string>
+    <string name="continue_button">Continue</string>
+    <string name="change_name">Change name</string>
+    <string name="today_label">TODAY</string>
+    <string name="empty_title">A clear start</string>
+    <string name="empty_body">Your plan will appear here once you can add your timetable.</string>
+</resources>
